@@ -1,0 +1,26 @@
+# Configuración para el microservicio de cursos
+# Este archivo debe subirse al repositorio Git: https://github.com/jrabuin/configservicios
+
+spring:
+  application:
+    name: microservicio-cursos
+  datasource:
+    url: jdbc:mysql://localhost:3306/libreria
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    username: root
+    password: LX19ctbr2004.
+  jpa:
+    database-platform: org.hibernate.dialect.MySQLDialect
+
+server:
+  port: 8080
+
+# Configuración de Eureka Client
+eureka:
+  client:
+    service-url:
+      default-zone: http://localhost:8761/eureka
+  instance:
+    prefer-ip-address: true
+    lease-renewal-interval-in-seconds: 5
+    lease-expiration-duration-in-seconds: 10

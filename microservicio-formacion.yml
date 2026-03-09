@@ -1,0 +1,24 @@
+# Configuración para el microservicio de formación
+# Este archivo debe subirse al repositorio Git: https://github.com/jrabuin/configservicios
+
+spring:
+  application:
+    name: microservicio-formacion
+
+server:
+  port: 1234
+
+# Configuración de Eureka Client
+eureka:
+  client:
+    service-url:
+      default-zone: http://localhost:8761/eureka
+  instance:
+    prefer-ip-address: true
+    lease-renewal-interval-in-seconds: 5
+    lease-expiration-duration-in-seconds: 10
+
+# Configuración para comunicación con microservicio de cursos vía Eureka
+microservicio:
+  cursos:
+    name: microservicio-cursos
